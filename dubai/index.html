@@ -1022,7 +1022,7 @@ const DAYS=[
   items:[
    {t:'10:00',ic:'bed',title:"צ'ק-אאוט מ-Dusit Thani",d:'אפשר עד 12:00.',map:HOTEL},
    {t:'10:30',ic:'car',title:'נוסעים לאי יאס',d:'כשעה ורבע בכביש E11.',link:dir(HOTEL,HOTEL2,'driving')},
-   {t:'12:00',ic:'bed',title:'מגיעים ל-The WB',d:'משאירים מזוודות. הצ׳ק-אין ב-15:00, ביקשנו חדרים צמודים.',map:HOTEL2},
+   {t:'12:00',ic:'bed',title:'מגיעים ל-The WB',d:'משאירים מזוודות. הצ׳ק-אין ב-15:00, ביקשנו חדרים צמודים. 🎁 ב-15:00 המלון מכין בחדר מתנה ליום ההולדת של ליה: עוגה (בלי בוטנים, אישרו), עיצוב מגבות ופינוקים. Guest Relations: אנסטסיה, +971 2 815 0000.',map:HOTEL2},
    {t:'12:30',ic:'star',title:'🐬 סי וורלד אבו דאבי',d:'פארק ים מקורה וממוזג: דולפינים, פינגווינים ואקווריום ענק. פתוח עד 18:00 בערך.',map:'SeaWorld Abu Dhabi'},
    {t:'18:30',ic:'star',title:'🕎 נר רביעי',d:'במלון.'},
    {t:'19:00',ic:'walk',title:'יאס ביי',d:'טיילת ומסעדות על המים.',sug:true,map:'Yas Bay Waterfront'}
@@ -1039,7 +1039,7 @@ const DAYS=[
   alert:'🎂 היום ליה חוגגת יום הולדת! ההכנות בלשונית "חוגגים".',
   tipText:'🕎 הערב נר שישי.',
   items:[
-   {t:'08:30',ic:'star',title:'הפתעה בבוקר',d:'בלונים, ברכה ושיר בחדר. אם ביקשנו מהמלון, גם קישוט או עוגה בארוחת הבוקר.',sug:true},
+   {t:'08:30',ic:'star',title:'הפתעה בבוקר',d:'בלונים, ברכה ושיר בחדר. העוגה מהמלון (בלי בוטנים) כבר תחכה בחדר מ-7.12. אופציה בתשלום: ביקור של באגס באני עם עוגיות וחלב (350 AED, בלי החזר) ב-17:00 או 18:50, להזמין דרך אנסטסיה.',sug:true},
    {t:'11:00',ic:'star',title:'⭐ פארק וורנר ברוס',d:'גות׳האם, מטרופוליס, באגס באני וטום וג׳רי. מקורה וממוזג, צמוד למלון.',map:'Warner Bros. World Abu Dhabi'},
    {t:'16:00',ic:'rest',title:'מנוחה ובריכה',d:'',sug:true,map:HOTEL2},
    {t:'18:00',ic:'star',title:'🕎 נר שישי',d:''},
@@ -1483,7 +1483,7 @@ function renderMissions(){
   const upd=()=>{const w=r.children[0].offsetWidth+12;let k=Math.round(Math.abs(r.scrollLeft)/w);k=Math.max(0,Math.min(n-1,k));[...d.children].forEach((x,i)=>x.classList.toggle('on',i===k))};
   r.addEventListener('scroll',upd,{passive:true});upd();
 })();
-const APP_VER='20261128-1440';
+const APP_VER='20261129-1350';
 function verLabel(){if(!APP_VER)return 'פיתוח';const m=APP_VER.match(/^(\d{4})(\d\d)(\d\d)-(\d\d)(\d\d)$/);return m?(+m[3])+'.'+(+m[2])+' בשעה '+m[4]+':'+m[5]:APP_VER}
 async function hardRefresh(){
   const bt=document.getElementById('refBtn');if(bt)bt.textContent='מתעדכן…';toast('🔄 מתעדכן…');
