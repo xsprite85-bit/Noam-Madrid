@@ -1484,7 +1484,7 @@ function renderMissions(){
   const upd=()=>{const w=r.children[0].offsetWidth+12;let k=Math.round(Math.abs(r.scrollLeft)/w);k=Math.max(0,Math.min(n-1,k));[...d.children].forEach((x,i)=>x.classList.toggle('on',i===k))};
   r.addEventListener('scroll',upd,{passive:true});upd();
 })();
-const APP_VER='20261130-2330';
+const APP_VER='20261201-0730';
 function verLabel(){if(!APP_VER)return 'פיתוח';const m=APP_VER.match(/^(\d{4})(\d\d)(\d\d)-(\d\d)(\d\d)$/);return m?(+m[3])+'.'+(+m[2])+' בשעה '+m[4]+':'+m[5]:APP_VER}
 async function hardRefresh(){
   const bt=document.getElementById('refBtn');if(bt)bt.textContent='מתעדכן…';toast('🔄 מתעדכן…');
@@ -1786,8 +1786,17 @@ const DOCS=[
 function renderDocs(){
   const el=document.getElementById('docs');if(!el)return;
   el.innerHTML=DOCS.map(d=>`<button class="doc" data-id="${d[0]}"><span class="e">${d[1]}</span><span>${d[2]}</span><span class="go">פתיחה ›</span></button>`).join('')+
-   '';
+   `<button class="packbtn" id="offBtn" style="margin-top:10px">⬇️ לשמור הכול בטלפון (לשימוש בלי קליטה) <span class="pkc" id="offSt">${store.get('offline','')?'נשמר ✓':''}</span></button>`;
   el.querySelectorAll('button.doc').forEach(b=>b.onclick=()=>openDoc(b.dataset.id));
+  document.getElementById('offBtn').onclick=saveOffline;
+}
+async function saveOffline(){
+  const st=document.getElementById('offSt');
+  const urls=['./','./index.html','./bg.jpg','./car.jpg',...DOCS.map(d=>'./docs/'+d[0]+'.bin')];
+  let ok=0;st.textContent='0/'+urls.length;
+  for(const u of urls){try{const r=await fetch(u,{cache:'reload'});if(r.ok){ok++;if(window.caches){const ks=await caches.keys();const k=ks.find(x=>x.startsWith('nd-'));if(k)(await caches.open(k)).put(u,r.clone())}}}catch(e){}st.textContent=ok+'/'+urls.length}
+  if(ok===urls.length){store.set('offline',new Date().toLocaleString('he-IL'));st.textContent='נשמר ✓';alert('הכול נשמר בטלפון ✓ האפליקציה והמסמכים יעבדו גם בלי קליטה.')}
+  else alert('חלק מהקבצים לא נשמרו. לנסות שוב כשיש אינטרנט.');
 }
 async function decDoc(id,code){
   const buf=await (await fetch('./docs/'+id+'.bin')).arrayBuffer();
