@@ -973,6 +973,7 @@ const DAYS=[
    {t:'09:30',ic:'car',title:'חונים בחניון אל-סיף',d:'חניון תת-קרקעי ענק (יותר מ-3,000 מקומות) לאורך הטיילת של Souk Al Seef, בצד של Bur Dubai. לפי סהר החניה חינם (רק הוואלה בתשלום). חוסך נהיגה בסמטאות הצרות של השווקים. בוויז: Al Seef Parking או Meeras Al Seef Parking.',map:'Al Seef Parking Dubai',link:dir(HOTEL,'Al Seef Parking Dubai','driving')},
    {t:'09:45',ic:'walk',title:'אל-פהידי ושוק הטקסטיל',d:'ברגל מהחניון: השכונה ההיסטורית עם מגדלי הרוח, ואחריה שוק הטקסטיל. ביום הלאום יש חגיגות על הקריק.',map:'Al Fahidi Historical Neighbourhood'},
    {t:'11:00',ic:'bus',title:'🛶 אברה לשוק הזהב והתבלינים',d:'חוצים את הקריק בסירת עץ מסורתית, 1–2 AED לאדם, במזומן. בצד השני: שוק התבלינים ושוק הזהב. חוזרים באברה לחניון.',map:'Dubai Gold Souk'},
+   {t:'12:00',ic:'bag',title:'גיפט וילג׳ (אם יש זמן)',d:'רשת חנויות זולה: בגדים, צעצועים, מזכרות. יש סניף בדיירה (Baniyas Square), ברגל מהשווקים, באותו צד של הקריק. אם נכנסים, דוחים את היציאה לדקל בבערך חצי שעה. עדיין מגיעים לתצפית לפני 15:00.',sug:true,map:'Gift Village Baniyas Square Deira'},
    {t:'12:45',ic:'car',title:'נוסעים לאי הדקל',d:'25–30 דקות: E11 (Sheikh Zayed Rd) דרומה, יציאה 34 ל-Palm Jumeirah. יש אגרות Salik, שיחויבו אוטומטית דרך חברת ההשכרה. חונים בחניון המקורה של Palm Jumeirah Mall (לשעבר Nakheel Mall). החניה חינם, ומהקומה השנייה יש מעבר ישיר למעלית התצפית. אפשר לאכול צהריים קל בקניון.',map:'Palm Jumeirah Mall',link:dir('Al Seef Parking Dubai','Palm Jumeirah Mall','driving')},
    {t:'13:15',ic:'camera',title:'תצפית הדקל (The View at The Palm)',d:'נכנסים לפני 15:00, בשעות שאינן שעות שיא: זול יותר ובלי תורים ארוכים. לפני העלייה יש תערוכה קצרה ומנהרת אקווריום על בניית האי. למעלה, בקומה 52 (240 מטר), תצפית 360 מעלות על הדקל ועל אטלנטיס, ומרפסת זכוכית (The Ledge) למי שאוהב ריגושים. בערך 110–115 AED למבוגר ומגיל 13, ו-79–80 AED לילדים בגילי 3–12. למשפחה: 490–505 AED. כדאי להזמין באינטרנט.',map:'The View at The Palm'},
    {t:'14:45',ic:'car',title:'נוסעים ל-JBR',d:'15–20 דקות: חוזרים ל-E11, יציאה 29 ל-The Beach, JBR. חונים בחניון התת-קרקעי של The Beach JBR. החניה עולה 20 AED לשעה, אבל קנייה מצטברת של 100 AED ומעלה בחנויות ובמסעדות שמשתתפות במבצע מזכה ב-3 שעות חינם. מערכת בלי מחסומים: סורקים את מספר הרכב בעמדת התיקוף לפני שיוצאים.',map:'The Beach JBR Parking',link:dir('Palm Jumeirah Mall','The Beach JBR','driving')},
@@ -1073,13 +1074,16 @@ const DAYS=[
 /* ---------- ALTERNATIVES (swipe) + CALENDAR OVERRIDES ---------- */
 const W=s=>({s,k:'warn'}), G=s=>({s,k:'good'}), N=s=>({s});
 const ALTS={
- d2_5:[
+ d2_2:[
+  {ic:'camera',title:'מסגרת דובאי (Dubai Frame)',d:'מסגרת תמונה בגובה 150 מטר עם רצפת זכוכית בגשר העליון, בפארק זעביל. כ-10 דקות נסיעה מאל-סיף. אפשר לעשות אותה בבוקר לפני אל-סיף (נפתחת ב-9:00) או במקום השווקים.',map:'Dubai Frame',link:'https://dubai.platinumlist.net/event-tickets/dubai-frame',trade:[G('נוף על דובאי הישנה והחדשה'),W('בחג יש תורים: כרטיסים באינטרנט'),N('כ-1–1.5 שעות')]}
+ ],
+ d2_6:[
   {ic:'star',title:'The Lost Chambers, אטלנטיס',d:'אקווריום בסגנון העיר האבודה אטלנטיס, עם מנהרות זכוכית. בקצה של הפאלם.',map:'The Lost Chambers Aquarium',trade:[G('מקורה וממוזג'),G('מתאים לכל הגילים'),W('בתשלום')]}
  ],
- d2_8:[
+ d2_9:[
   {ic:'food',title:'ארוחת ערב ב-Zouzou',d:'מסעדה מומלצת ב-JBR, ליד החוף. בערב חג כדאי להזמין. גם היא נחשבת להוצאה בשביל החניה, אם היא משתתפת במבצע.',map:'Zouzou JBR Dubai',trade:[G('ארוחה ישיבה'),W('יקר יותר'),W('צריך להזמין')]}
  ],
- d2_9:[
+ d2_10:[
   {ic:'star',title:'רחפנים ב-22:00',d:'המופע השני, פחות צפוף. ארוחת ערב רגועה קודם.',map:'Bluewaters Island Dubai',trade:[G('פחות אנשים'),W('מאוחר לליה')]}
  ],
  d3_2:[
@@ -1101,7 +1105,7 @@ const CALX={ d1_1:{end:'17:25'}, d11_4:{end:'18:25'} };
 const GS=q=>'https://www.google.com/search?q='+encodeURIComponent(q);
 const PL_YAS='https://abu-dhabi.platinumlist.net/event-tickets/yas-island-theme-parks-ferrari-world-abu-dhabi-yas-waterworld-warner-bros-world';
 const BOOK={
- d2_5:{u:GS('The View at The Palm tickets non-prime'),l:'חיפוש כרטיסים',by:'מומלץ באינטרנט, כניסה לפני 15:00'},
+ d2_6:{u:GS('The View at The Palm tickets non-prime'),l:'חיפוש כרטיסים',by:'מומלץ באינטרנט, כניסה לפני 15:00'},
  d3_2:{u:GS('Real Madrid World Dubai tickets'),l:'חיפוש כרטיסים',by:'בחג: באינטרנט כמה ימים לפני',must:1},
  d3_4:{u:'https://dubai.platinumlist.net/event-tickets/at-the-top',l:'כרטיסים',by:'שקיעה ביום חג נגמרת מהר: להזמין עכשיו',must:1},
  d4_1:{u:GS('Dubai Miracle Garden tickets'),l:'חיפוש כרטיסים',by:'באינטרנט חוסכים תור'},
@@ -1399,6 +1403,7 @@ function renderDay(id){
         <div class="t"><span class="tag alt">חלופה</span>${a.title}</div>
         <div class="d">${a.d}</div>
         <div class="chips2">${a.trade.map(c=>`<span class="tr ${c.k||''}">${c.s}</span>`).join('')}</div>
+        ${a.link?`<div class="d"><a href="${a.link}" target="_blank" rel="noopener">🎟️ כרטיסים</a></div>`:''}
         ${actsHTML(key,mapQ(a.map),calURL(d,i,a.title,a.map),isDone)}</div>`).join('');
       body=`<div class="altwrap"><div class="alts" data-k="${key}">${slides}</div>
         <div class="dots" data-k="${key}">${[0,...alts.map((_,j)=>j+1)].map(j=>`<i class="${j===sel?'on':''}"></i>`).join('')}</div></div>`;
@@ -1485,7 +1490,7 @@ function renderMissions(){
   const upd=()=>{const w=r.children[0].offsetWidth+12;let k=Math.round(Math.abs(r.scrollLeft)/w);k=Math.max(0,Math.min(n-1,k));[...d.children].forEach((x,i)=>x.classList.toggle('on',i===k))};
   r.addEventListener('scroll',upd,{passive:true});upd();
 })();
-const APP_VER='20261202-0035';
+const APP_VER='20261202-0040';
 function verLabel(){if(!APP_VER)return 'פיתוח';const m=APP_VER.match(/^(\d{4})(\d\d)(\d\d)-(\d\d)(\d\d)$/);return m?(+m[3])+'.'+(+m[2])+' בשעה '+m[4]+':'+m[5]:APP_VER}
 async function hardRefresh(){
   const bt=document.getElementById('refBtn');if(bt)bt.textContent='מתעדכן…';toast('🔄 מתעדכן…');
