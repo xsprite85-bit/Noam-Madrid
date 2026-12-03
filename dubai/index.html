@@ -1312,7 +1312,7 @@ function dayExtras(d){
   let h=`<div class="dx"><span>🌅 שקיעה ${ss}</span>`;
   if(n>=1&&n<=8&&d.id!=='d11')h+=`<span>🕎 נר ${HN_NAMES[n]}${fri?' · לפני השקיעה (ערב שבת)':' · עם צאת הכוכבים'}</span>`;
   const hk=d.loc==='auh'||d.id==='d7'?1:0;
-  h+=`</div><div class="acts dxa"><a class="btn nav" target="_blank" rel="noopener" href="${mapQ(hk?HOTEL2:HOTEL)}">${ico('bed')}ניווט למלון</a><button class="btn ghost" onclick="showAddr(${hk})">${ico('taxi')}כתובת לנהג</button></div>`;
+  h+=`</div><div class="acts dxa"><a class="btn nav" target="_blank" rel="noopener" href="${mapQ(hk?HOTEL2:HOTEL)}">${ico('bed')}ניווט למלון</a><a class="btn waze" target="_blank" rel="noopener" href="${wazeOf(mapQ(hk?HOTEL2:HOTEL))}">🚗 Waze</a><button class="btn ghost" onclick="showAddr(${hk})">${ico('taxi')}כתובת לנהג</button></div>`;
   return h;
 }
 /* ---------- weather (Open-Meteo, cached, per city) ---------- */
@@ -1493,7 +1493,7 @@ function renderMissions(){
   const upd=()=>{const w=r.children[0].offsetWidth+12;let k=Math.round(Math.abs(r.scrollLeft)/w);k=Math.max(0,Math.min(n-1,k));[...d.children].forEach((x,i)=>x.classList.toggle('on',i===k))};
   r.addEventListener('scroll',upd,{passive:true});upd();
 })();
-const APP_VER='20261203-1350';
+const APP_VER='20261203-1355';
 function verLabel(){if(!APP_VER)return 'פיתוח';const m=APP_VER.match(/^(\d{4})(\d\d)(\d\d)-(\d\d)(\d\d)$/);return m?(+m[3])+'.'+(+m[2])+' בשעה '+m[4]+':'+m[5]:APP_VER}
 async function hardRefresh(){
   const bt=document.getElementById('refBtn');if(bt)bt.textContent='מתעדכן…';toast('🔄 מתעדכן…');
