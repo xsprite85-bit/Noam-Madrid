@@ -999,7 +999,7 @@ const DAYS=[
   tipText:'🌸 גן הפרחים וגן הפרפרים צמודים, באותו חניון. גלובל וילג׳ נפתח רק ב-16:00.',
   items:[
    {t:'08:30',ic:'food',title:'ארוחת בוקר במלון',d:''},
-   {t:'09:00',ic:'walk',title:'גן הפרחים (Miracle Garden)',d:'מיליוני פרחים בצורות של לבבות, טירות ואפילו מטוס. נפתח ב-9:00, בבוקר נעים ופחות צפוף.',map:'Dubai Miracle Garden'},
+   {t:'09:00',ic:'walk',title:'גן הפרחים (Miracle Garden)',d:'מיליוני פרחים בצורות של לבבות, טירות ואפילו מטוס. נפתח ב-9:00, בבוקר נעים ופחות צפוף. 🎟️ יש 4 כרטיסים במסמכים (הזמנה RT031226QWPEB8). כל כרטיס הוא לכניסה אחת, ואסור להכניס אוכל מבחוץ. לחמישה אנשים חסר כרטיס אחד: לקנות בקופה.',map:'Dubai Miracle Garden'},
    {t:'11:00',ic:'star',title:'גן הפרפרים',d:'אם יש זמן. צמוד לגן הפרחים, מקורה וממוזג, עם אלפי פרפרים.',map:'Dubai Butterfly Garden'},
    {t:'13:00',ic:'rest',title:'חוזרים למלון',d:'צהריים, מנוחה ומתארגנים לשבת.',sug:true,map:HOTEL},
    {t:'17:10',ic:'star',title:'🕎 הדלקת נר ראשון',d:'לפני השקיעה, כי זה ערב שבת. מדליקים במלון לפני שיוצאים.'},
@@ -1108,7 +1108,7 @@ const BOOK={
  d2_6:{u:GS('The View at The Palm tickets non-prime'),l:'חיפוש כרטיסים',by:'מומלץ באינטרנט, כניסה לפני 15:00'},
  d3_2:{u:GS('Real Madrid World Dubai tickets'),l:'חיפוש כרטיסים',by:'בחג: באינטרנט כמה ימים לפני',must:1},
  d3_4:{u:'https://dubai.platinumlist.net/event-tickets/at-the-top',l:'כרטיסים',by:'שקיעה ביום חג נגמרת מהר: להזמין עכשיו',must:1},
- d4_1:{u:GS('Dubai Miracle Garden tickets'),l:'חיפוש כרטיסים',by:'באינטרנט חוסכים תור'},
+ d4_1:{u:GS('Dubai Miracle Garden tickets'),l:'עוד כרטיס',by:'יש 4 מתוך 5. את החסר אפשר לקנות בקופה'},
  d4_2:{u:GS('Dubai Butterfly Garden tickets'),l:'חיפוש כרטיסים',by:'אפשר גם בקופה'},
  d4_5:{u:GS('Global Village Dubai tickets online'),l:'עוד 2 כרטיסים',by:'יש 3 מתוך 5. את השניים החסרים אפשר לקנות בקופה'},
  d5_0:{u:GS('Ski Dubai Snow Park tickets'),l:'חיפוש כרטיסים',by:'בסוף שבוע כדאי כמה ימים לפני',must:1},
@@ -1490,7 +1490,7 @@ function renderMissions(){
   const upd=()=>{const w=r.children[0].offsetWidth+12;let k=Math.round(Math.abs(r.scrollLeft)/w);k=Math.max(0,Math.min(n-1,k));[...d.children].forEach((x,i)=>x.classList.toggle('on',i===k))};
   r.addEventListener('scroll',upd,{passive:true});upd();
 })();
-const APP_VER='20261203-0930';
+const APP_VER='20261203-0940';
 function verLabel(){if(!APP_VER)return 'פיתוח';const m=APP_VER.match(/^(\d{4})(\d\d)(\d\d)-(\d\d)(\d\d)$/);return m?(+m[3])+'.'+(+m[2])+' בשעה '+m[4]+':'+m[5]:APP_VER}
 async function hardRefresh(){
   const bt=document.getElementById('refBtn');if(bt)bt.textContent='מתעדכן…';toast('🔄 מתעדכן…');
@@ -1788,6 +1788,7 @@ const DOCS=[
  ['wb','🏨','אישור הזמנה · The WB (לילה 10–11.12)','wb-booking.pdf'],
  ['ins','🩺','ביטוח נסיעות · הראל (כל החמישה)','harel-travel-insurance.pdf'],
  ['gv','🎪','כרטיסי כניסה · גלובל וילג׳ (3 כרטיסים)','global-village-tickets.pdf'],
+ ['mg','🌸','כרטיסי כניסה · גן הפרחים Miracle Garden (4 כרטיסים)','miracle-garden-tickets.pdf'],
  ['rc','🛡️','ביטוח השתתפות עצמית לרכב · RentalCover','rentalcover-SJUG-KYCK-INS.pdf']
 ];
 function renderDocs(){
