@@ -126,6 +126,7 @@ h3{margin:0 0 6px;font-size:17px}
   border-radius:10px;padding:8px 12px;text-decoration:none}
 .btn svg{width:16px;height:16px}
 .btn.nav{background:var(--navy);color:#fff}
+.btn.waze{background:#33ccff;color:#0b2a3a}
 .btn.chk{background:#e8edf7;color:var(--ink)}
 .it.done .btn.chk{background:var(--ok);color:var(--navy)}
 .btn.gold{background:linear-gradient(180deg,var(--gold2),var(--gold));color:var(--navy)}
@@ -951,6 +952,7 @@ const HOTEL='Dusit Thani Dubai, Sheikh Zayed Road, Dubai';
 const HOTEL2='The WB Abu Dhabi, Yas Island, Abu Dhabi';
 const AUH='Zayed International Airport Terminal A, Abu Dhabi';
 const mapQ=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
+const wazeOf=u=>{try{const x=new URL(u);const q=x.searchParams.get('destination')||x.searchParams.get('query');return q?'https://waze.com/ul?q='+encodeURIComponent(q)+'&navigate=yes':''}catch(e){return ''}};
 const dir=(o,d,m)=>'https://www.google.com/maps/dir/?api=1&origin='+encodeURIComponent(o)+'&destination='+encodeURIComponent(d)+'&travelmode='+m;
 const FR=f=>['https://www.flightradar24.com/data/flights/'+f,'מצב הטיסה'];
 const DAYS=[
@@ -1289,7 +1291,8 @@ function calURL(d,i,title,loc){
 function actsHTML(key,nav,cal,isDone,live){
   return `<div class="acts">
     ${live?`<a class="btn gold" target="_blank" rel="noopener" href="${live[0]}">${ico('plane')}${live[1]}</a>`:''}
-    ${nav?`<a class="btn nav" target="_blank" rel="noopener" href="${nav}">${ico('map')}ניווט</a>`:''}
+    ${nav?`<a class="btn nav" target="_blank" rel="noopener" href="${nav}">${ico('map')}גוגל</a>`:''}
+    ${nav&&wazeOf(nav)?`<a class="btn waze" target="_blank" rel="noopener" href="${wazeOf(nav)}">🚗 Waze</a>`:''}
     ${cal?`<a class="btn cal" target="_blank" rel="noopener" href="${cal}">${ico('cal')}ליומן</a>`:''}
     <button class="btn chk" data-k="${key}">${ico('check')}${isDone?'בוצע!':'סמן כבוצע'}</button></div>`;
 }
@@ -1490,7 +1493,7 @@ function renderMissions(){
   const upd=()=>{const w=r.children[0].offsetWidth+12;let k=Math.round(Math.abs(r.scrollLeft)/w);k=Math.max(0,Math.min(n-1,k));[...d.children].forEach((x,i)=>x.classList.toggle('on',i===k))};
   r.addEventListener('scroll',upd,{passive:true});upd();
 })();
-const APP_VER='20261203-0940';
+const APP_VER='20261203-1350';
 function verLabel(){if(!APP_VER)return 'פיתוח';const m=APP_VER.match(/^(\d{4})(\d\d)(\d\d)-(\d\d)(\d\d)$/);return m?(+m[3])+'.'+(+m[2])+' בשעה '+m[4]+':'+m[5]:APP_VER}
 async function hardRefresh(){
   const bt=document.getElementById('refBtn');if(bt)bt.textContent='מתעדכן…';toast('🔄 מתעדכן…');
