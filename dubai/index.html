@@ -999,7 +999,7 @@ const DAYS=[
   items:[
    {t:'08:30',ic:'food',title:'ארוחת בוקר במלון',d:''},
    {t:'10:15',ic:'car',title:'נוסעים ל-Dubai Parks',d:'כ-40 דקות בכביש E11.',link:dir(HOTEL,'Real Madrid World Dubai','driving')},
-   {t:'11:00',ic:'star',title:'⚽ פארק ריאל מדריד',d:'פארק השעשועים הראשון בעולם של ריאל מדריד: מתקנים, סימולטורים ומוזיאון. נפתח ב-11:00. לחלק מהמתקנים יש מגבלת גובה.',map:'Real Madrid World Dubai'},
+   {t:'11:00',ic:'star',title:'⚽ פארק ריאל מדריד',d:'פארק השעשועים הראשון בעולם של ריאל מדריד: מתקנים, סימולטורים ומוזיאון. נפתח ב-11:00. לחלק מהמתקנים יש מגבלת גובה. 🎟️ יש 4 שוברים במסמכים (Dubai Parks and Resorts, ‏Any 1 Park, ל-4.12, הזמנה DREAM-BK-20261203-00006). מציגים בטלפון בכניסה הראשית, וכל ברקוד הוא לאדם אחד. רק ילדים מתחת לגיל 3 נכנסים בחינם, אז לחמישה אנשים חסר שובר אחד. אסור להכניס אוכל מבחוץ. אי אפשר לבטל או לשנות. סוכנות: Tic Dubai, ‎+972553167140.',map:'Real Madrid World Dubai'},
    {t:'15:15',ic:'car',title:'חוזרים למלון',d:'כ-40 דקות. חייבים להגיע לפני הדלקת הנרות. מחליפים בגדים ונחים.',link:dir('Real Madrid World Dubai',HOTEL,'driving')},
    {t:'17:10',ic:'star',title:'🕎 הדלקת נר ראשון',d:'לפני השקיעה, כי זה ערב שבת. מדליקים במלון לפני שיוצאים.'},
    {t:'18:15',ic:'camera',title:'⭐ At the Top, בורג׳ ח׳ליפה (אופציה)',d:'תצפית לילה בקומות 124–125 על העיר המוארת. השקיעה כבר תהיה מאחוריכם בגלל הדלקת הנרות.',sug:true,map:'At the Top Burj Khalifa'},
@@ -1107,7 +1107,7 @@ const GS=q=>'https://www.google.com/search?q='+encodeURIComponent(q);
 const PL_YAS='https://abu-dhabi.platinumlist.net/event-tickets/yas-island-theme-parks-ferrari-world-abu-dhabi-yas-waterworld-warner-bros-world';
 const BOOK={
  d2_6:{u:GS('The View at The Palm tickets non-prime'),l:'חיפוש כרטיסים',by:'מומלץ באינטרנט, כניסה לפני 15:00'},
- d4_2:{u:GS('Real Madrid World Dubai tickets'),l:'חיפוש כרטיסים',by:'להזמין היום באינטרנט, לשישי 4.12',must:1},
+ d4_2:{u:GS('Real Madrid World Dubai tickets'),l:'עוד כרטיס',by:'יש 4 מתוך 5. לברר עם Tic Dubai או לקנות בקופה'},
  d4_5:{u:'https://dubai.platinumlist.net/event-tickets/at-the-top',l:'כרטיסים',by:'אם עוד לא הוזמן: ערב 4.12 אחרי 18:00'},
  d3_1:{u:GS('Dubai Miracle Garden tickets'),l:'עוד כרטיס',by:'יש 4 מתוך 5. את החסר אפשר לקנות בקופה'},
  d3_2:{u:GS('Dubai Butterfly Garden tickets'),l:'חיפוש כרטיסים',by:'אפשר גם בקופה'},
@@ -1493,7 +1493,7 @@ function renderMissions(){
   const upd=()=>{const w=r.children[0].offsetWidth+12;let k=Math.round(Math.abs(r.scrollLeft)/w);k=Math.max(0,Math.min(n-1,k));[...d.children].forEach((x,i)=>x.classList.toggle('on',i===k))};
   r.addEventListener('scroll',upd,{passive:true});upd();
 })();
-const APP_VER='20261203-1400';
+const APP_VER='20261203-2345';
 function verLabel(){if(!APP_VER)return 'פיתוח';const m=APP_VER.match(/^(\d{4})(\d\d)(\d\d)-(\d\d)(\d\d)$/);return m?(+m[3])+'.'+(+m[2])+' בשעה '+m[4]+':'+m[5]:APP_VER}
 async function hardRefresh(){
   const bt=document.getElementById('refBtn');if(bt)bt.textContent='מתעדכן…';toast('🔄 מתעדכן…');
@@ -1792,6 +1792,7 @@ const DOCS=[
  ['ins','🩺','ביטוח נסיעות · הראל (כל החמישה)','harel-travel-insurance.pdf'],
  ['gv','🎪','כרטיסי כניסה · גלובל וילג׳ (3 כרטיסים)','global-village-tickets.pdf'],
  ['mg','🌸','כרטיסי כניסה · גן הפרחים Miracle Garden (4 כרטיסים)','miracle-garden-tickets.pdf'],
+ ['dpr','⚽','שוברים · Dubai Parks and Resorts, 4.12 (4 שוברים)','dubai-parks-4-dec.pdf'],
  ['rc','🛡️','ביטוח השתתפות עצמית לרכב · RentalCover','rentalcover-SJUG-KYCK-INS.pdf']
 ];
 function renderDocs(){
