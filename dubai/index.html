@@ -1012,13 +1012,13 @@ const DAYS=[
    {t:'18:30',ic:'car',title:'חוזרים למלון',d:'כ-40 דקות.',link:dir('Riverland Dubai',HOTEL,'driving')},
    {t:'20:00',ic:'star',title:'🕎 נר שני',d:'במלון, אחרי צאת השבת.'}
   ]},
- {id:'d6',date:'2026-12-06',loc:'dxb',chip:'א׳ 6.12',num:'יום 6',title:'שלג, סוק ופסטיבל החורף ⛷️🎄',status:'partial',
-  tipText:'🧳 הערב האחרון בדובאי: מחר צ׳ק-אאוט ונסיעה לאבו דאבי. 🕎 נר שלישי. את דובאי מול כבר עשיתם, אז סקי דובאי וסוק מדינת ג׳ומיירה עברו לכאן.',
+ {id:'d6',date:'2026-12-06',loc:'dxb',chip:'א׳ 6.12',num:'יום 6',title:'תצפית הדקל ושלג ⛷️🌴',status:'partial',
+  tipText:'🧳 הערב האחרון בדובאי: מחר צ׳ק-אאוט ונסיעה לאבו דאבי. 🕎 נר שלישי.',
   items:[
-   {t:'09:30',ic:'walk',title:'העיר העתיקה אל-פהידי',d:'אל-פהידי והאברה כבר בתוכנית של 2.12. אם לא הספקתם אז, אופציה לבוקר: סמטאות ובתים עם מגדלי רוח, ארוחת בוקר ב-Arabian Tea House ושיט באברה בקריק בדירהם אחד.',sug:true,map:'Al Fahidi Historical Neighbourhood'},
-   {t:'10:00',ic:'star',title:'⛷️ סקי דובאי',d:'שלג מקורה בקניון האמירויות: מגלשות, פינגווינים וסקי. יש גם קישוטי כריסמס. מקבלים ביגוד חם, כדאי גרביים חמות משלנו.',map:'Ski Dubai'},
-   {t:'13:00',ic:'bag',title:'סוק מדינת ג׳ומיירה',d:'קניון בסגנון שוק ערבי ישן, עם תעלות מים ונוף לבורג׳ אל-ערב. מ-12:00 יש שוק כריסמס. מסעדה וחנות הפרחים Forever Rose.',map:'Souk Madinat Jumeirah'},
-   {t:'16:00',ic:'star',title:'פסטיבל החורף, דובאי פסטיבל סיטי',d:'נפתח מ-16:00, כ-25 דקות מקניון האמירויות. שוק כריסמס על המים (בתשלום), ובערב מופע המזרקות והלייזר IMAGINE.',map:'Dubai Festival City Mall'},
+   {t:'08:30',ic:'food',title:'ארוחת בוקר במלון',d:''},
+   {t:'10:00',ic:'camera',title:'🌴 תצפית הדקל (The View at The Palm)',d:'בקומה 52 (240 מטר): תצפית 360 מעלות על הדקל ועל אטלנטיס, מרפסת זכוכית (The Ledge), ולפני העלייה תערוכה ומנהרת אקווריום. לפני 15:00 זה שעות שאינן שעות שיא, זול יותר. חונים בחניון של Palm Jumeirah Mall, החניה חינם, ומהקומה השנייה יש מעבר ישיר למעלית התצפית. כ-25 דקות מהמלון. להראות בקופה את התו של ליה.',map:'The View at The Palm',link:dir(HOTEL,'Palm Jumeirah Mall','driving')},
+   {t:'13:00',ic:'star',title:'⛷️ סקי דובאי (או PLAY DXB / מוזיאון הממתקים)',d:'שלג מקורה בקניון האמירויות: מגלשות, פינגווינים וסקי. יש גם קישוטי כריסמס. מקבלים ביגוד חם, כדאי גרביים חמות משלנו. כ-20 דקות נסיעה מהדקל. לנועם, אחרי החום: לבוש חם ולא להתעייף יותר מדי. בהחלקה הצידה יש חלופות: PLAY DXB בדובאי מול, או מוזיאון הממתקים.',map:'Ski Dubai'},
+   {t:'17:00',ic:'star',title:'פסטיבל החורף, דובאי פסטיבל סיטי (אם יש כוח)',d:'נפתח מ-16:00, כ-25 דקות מקניון האמירויות. שוק כריסמס על המים (בתשלום), ובערב מופע המזרקות והלייזר IMAGINE.',sug:true,map:'Dubai Festival City Mall'},
    {t:'19:00',ic:'food',title:'ארוחת ערב',d:'כשר: המזנון הכשר במלון InterContinental, באותו מתחם. או מסעדות על המים בפסטיבל סיטי.',sug:true,map:'InterContinental Dubai Festival City'},
    {t:'21:00',ic:'bag',title:'🕎 נר שלישי ואורזים',d:'מחר עוברים לאבו דאבי.'}
   ]},
@@ -1085,6 +1085,13 @@ const ALTS={
  d2_10:[
   {ic:'star',title:'רחפנים ב-22:00',d:'המופע השני, פחות צפוף. ארוחת ערב רגועה קודם.',map:'Bluewaters Island Dubai',trade:[G('פחות אנשים'),W('מאוחר לליה')]}
  ],
+ d6_1:[
+  {ic:'star',title:'The Lost Chambers, אטלנטיס',d:'אקווריום בסגנון העיר האבודה אטלנטיס, עם מנהרות זכוכית. בקצה של הדקל.',map:'The Lost Chambers Aquarium',trade:[G('מקורה וממוזג'),G('מתאים לכל הגילים'),W('בתשלום')]}
+ ],
+ d6_2:[
+  {ic:'star',title:'🎮 PLAY DXB, דובאי מול',d:'פארק משחקים מקורה בדובאי מול: מציאות מדומה, סימולטורים ומשחקים. כ-25 דקות מהדקל. טוב במיוחד לנועם ולרומי.',map:'PLAY DXB Dubai Mall',trade:[G('מקורה וממוזג'),G('נועם ורומי'),W('לליה פחות מתקנים'),N('משלמים לפי מתקן או כרטיס יומי')]},
+  {ic:'star',title:'🍭 מוזיאון הממתקים (Museum of Candy)',d:'יותר מ-15 חדרים בנושא ממתקים: בריכת דובוני גומי, חדר שערות סבתא, יצירות מממתקים. בערך שעה. ברחוב Umm Hurair באזור Oud Metha, כ-30 דקות מהדקל. מכרטיס 119 AED, מומלץ להזמין באינטרנט. ⚠️ ליה: יש שם ממתקים חופשיים בכל חדר. לבדוק כל ממתק לבוטנים לפני שהיא אוכלת, ולהחזיק את האפיפן בהישג יד.',map:'Museum of Candy Dubai Umm Hurair',trade:[G('כיף לכל הגילים'),G('מקורה וממוזג'),W('סיכון לבוטנים לליה'),N('בערך שעה')]}
+ ],
  d5_2:[
   {ic:'star',title:'לגולנד דובאי',d:'באותו מתחם של Dubai Parks, צמוד לפארק של ריאל מדריד.',map:'Legoland Dubai',trade:[G('מושלם לליה ולרומי'),W('פחות מתאים לנועם'),N('אפשר להתפצל: חלק פה וחלק בריאל')]}
  ],
@@ -1103,7 +1110,8 @@ const BOOK={
  d3_1:{u:GS('Dubai Miracle Garden tickets'),l:'כרטיסים',by:'✓ יש 4 כרטיסים, וליה נכנסת בחינם עם התו'},
  d3_2:{u:GS('Dubai Butterfly Garden tickets'),l:'חיפוש כרטיסים',by:'אפשר גם בקופה'},
  d3_3:{u:GS('Global Village Dubai tickets online'),l:'כרטיסים',by:'✓ יש 3 כרטיסים. ליה ומלווה אחד נכנסים בחינם עם התו'},
- d6_1:{u:GS('Ski Dubai Snow Park tickets'),l:'חיפוש כרטיסים',by:'להזמין היום באינטרנט, ל-6.12',must:1},
+ d6_1:{u:GS('The View at The Palm tickets non-prime'),l:'חיפוש כרטיסים',by:'באינטרנט זול יותר, כניסה לפני 15:00'},
+ d6_2:{u:GS('Ski Dubai Snow Park tickets'),l:'חיפוש כרטיסים',by:'להזמין היום באינטרנט, ל-6.12'},
  d6_4:{u:'https://wa.me/971527849508',l:'💬 הזמנה',by:'אם רוצים כשר: יום לפני'},
  d7_3:{inc:1},
  d8_0:{inc:1},
@@ -1175,8 +1183,8 @@ const MEALS=[
  {day:'שבת 5.12 · ריאל וריברלנד',rows:[
   {k:'צהריים',t:'~13:30',d:'בתוך הפארק (אסור להכניס אוכל מבחוץ).'},
   {k:'ארוחת ערב',t:'~17:00',d:'בריברלנד, מסעדות לאורך הנהר. לנועם: אוכל קל.',map:'Riverland Dubai'}]},
- {day:'ראשון 6.12 · שלג וסוק',rows:[
-  {k:'צהריים',t:'13:00',d:'בסוק מדינת ג׳ומיירה.',map:'Souk Madinat Jumeirah'},
+ {day:'ראשון 6.12 · הדקל ושלג',rows:[
+  {k:'צהריים',t:'~12:30',d:'ב-Palm Jumeirah Mall אחרי התצפית, או בקניון האמירויות ליד סקי דובאי.',map:'Mall of the Emirates'},
   {k:'ערב',t:'19:00',d:'כשר: המזנון ב-InterContinental Festival City.',map:'InterContinental Dubai Festival City'}]},
  {day:'רביעי 9.12 · יום ההולדת של ליה',rows:[
   {k:'ארוחת יום ההולדת',t:'19:00',d:'מזמינים שולחן ביאס ביי ומספרים שיש יום הולדת. כשר: The Kosher Place באבו דאבי, או ארוחה כשרה שמזמינים מראש מהמלון.',map:'Yas Bay Waterfront'}]}
@@ -1484,7 +1492,7 @@ function renderMissions(){
   const upd=()=>{const w=r.children[0].offsetWidth+12;let k=Math.round(Math.abs(r.scrollLeft)/w);k=Math.max(0,Math.min(n-1,k));[...d.children].forEach((x,i)=>x.classList.toggle('on',i===k))};
   r.addEventListener('scroll',upd,{passive:true});upd();
 })();
-const APP_VER='20261205-1100';
+const APP_VER='20261205-1105';
 function verLabel(){if(!APP_VER)return 'פיתוח';const m=APP_VER.match(/^(\d{4})(\d\d)(\d\d)-(\d\d)(\d\d)$/);return m?(+m[3])+'.'+(+m[2])+' בשעה '+m[4]+':'+m[5]:APP_VER}
 async function hardRefresh(){
   const bt=document.getElementById('refBtn');if(bt)bt.textContent='מתעדכן…';toast('🔄 מתעדכן…');
