@@ -1016,7 +1016,7 @@ const DAYS=[
   tipText:'🧳 הערב האחרון בדובאי: מחר צ׳ק-אאוט ונסיעה לאבו דאבי. 🕎 נר שלישי.',
   items:[
    {t:'08:30',ic:'food',title:'ארוחת בוקר במלון',d:''},
-   {t:'10:00',ic:'camera',title:'🌴 תצפית הדקל (The View at The Palm)',d:'בקומה 52 (240 מטר): תצפית 360 מעלות על הדקל ועל אטלנטיס, מרפסת זכוכית (The Ledge), ולפני העלייה תערוכה ומנהרת אקווריום. לפני 15:00 זה שעות שאינן שעות שיא, זול יותר. חונים בחניון של Palm Jumeirah Mall, החניה חינם, ומהקומה השנייה יש מעבר ישיר למעלית התצפית. כ-25 דקות מהמלון. להראות בקופה את התו של ליה.',map:'The View at The Palm',link:dir(HOTEL,'Palm Jumeirah Mall','driving')},
+   {t:'10:00',ic:'camera',title:'🌴 תצפית הדקל (The View at The Palm)',d:'בקומה 52 (240 מטר): תצפית 360 מעלות על הדקל ועל אטלנטיס, מרפסת זכוכית (The Ledge), ולפני העלייה תערוכה ומנהרת אקווריום. לפני 15:00 זה שעות שאינן שעות שיא, זול יותר. חונים בחניון של Palm Jumeirah Mall, החניה חינם, ומהקומה השנייה יש מעבר ישיר למעלית התצפית. כ-25 דקות מהמלון. 🎟️ יש 4 שוברים במסמכים (2 מבוגרים ו-2 ילדים, הזמנה DREAM-BK-20261206-00002). כניסה רק בשעות שאינן שעות שיא, כלומר לפני 15:00. מציגים בטלפון בכניסה, על הגג בקומה 2 של הקניון. ליה בחינם עם התו. לכרטיסי ילדים עלולים לבקש תעודה מקורית: לקחת את הדרכונים. אסור להכניס אוכל.',map:'The View at The Palm',link:dir(HOTEL,'Palm Jumeirah Mall','driving')},
    {t:'13:00',ic:'star',title:'⛷️ סקי דובאי (או PLAY DXB / מוזיאון הממתקים)',d:'שלג מקורה בקניון האמירויות: מגלשות, פינגווינים וסקי. יש גם קישוטי כריסמס. מקבלים ביגוד חם, כדאי גרביים חמות משלנו. כ-20 דקות נסיעה מהדקל. לנועם, אחרי החום: לבוש חם ולא להתעייף יותר מדי. בהחלקה הצידה יש חלופות: PLAY DXB בדובאי מול, או מוזיאון הממתקים.',map:'Ski Dubai'},
    {t:'17:00',ic:'star',title:'פסטיבל החורף, דובאי פסטיבל סיטי (אם יש כוח)',d:'נפתח מ-16:00, כ-25 דקות מקניון האמירויות. שוק כריסמס על המים (בתשלום), ובערב מופע המזרקות והלייזר IMAGINE.',sug:true,map:'Dubai Festival City Mall'},
    {t:'19:00',ic:'food',title:'ארוחת ערב',d:'כשר: המזנון הכשר במלון InterContinental, באותו מתחם. או מסעדות על המים בפסטיבל סיטי.',sug:true,map:'InterContinental Dubai Festival City'},
@@ -1110,7 +1110,7 @@ const BOOK={
  d3_1:{u:GS('Dubai Miracle Garden tickets'),l:'כרטיסים',by:'✓ יש 4 כרטיסים, וליה נכנסת בחינם עם התו'},
  d3_2:{u:GS('Dubai Butterfly Garden tickets'),l:'חיפוש כרטיסים',by:'אפשר גם בקופה'},
  d3_3:{u:GS('Global Village Dubai tickets online'),l:'כרטיסים',by:'✓ יש 3 כרטיסים. ליה ומלווה אחד נכנסים בחינם עם התו'},
- d6_1:{u:GS('The View at The Palm tickets non-prime'),l:'חיפוש כרטיסים',by:'באינטרנט זול יותר, כניסה לפני 15:00'},
+ d6_1:{u:GS('The View at The Palm tickets non-prime'),l:'כרטיסים',by:'✓ יש 4 שוברים. כניסה לפני 15:00'},
  d6_2:{u:GS('Ski Dubai Snow Park tickets'),l:'חיפוש כרטיסים',by:'להזמין היום באינטרנט, ל-6.12'},
  d6_4:{u:'https://wa.me/971527849508',l:'💬 הזמנה',by:'אם רוצים כשר: יום לפני'},
  d7_3:{inc:1},
@@ -1492,7 +1492,7 @@ function renderMissions(){
   const upd=()=>{const w=r.children[0].offsetWidth+12;let k=Math.round(Math.abs(r.scrollLeft)/w);k=Math.max(0,Math.min(n-1,k));[...d.children].forEach((x,i)=>x.classList.toggle('on',i===k))};
   r.addEventListener('scroll',upd,{passive:true});upd();
 })();
-const APP_VER='20261205-1105';
+const APP_VER='20261206-0940';
 function verLabel(){if(!APP_VER)return 'פיתוח';const m=APP_VER.match(/^(\d{4})(\d\d)(\d\d)-(\d\d)(\d\d)$/);return m?(+m[3])+'.'+(+m[2])+' בשעה '+m[4]+':'+m[5]:APP_VER}
 async function hardRefresh(){
   const bt=document.getElementById('refBtn');if(bt)bt.textContent='מתעדכן…';toast('🔄 מתעדכן…');
@@ -1792,6 +1792,7 @@ const DOCS=[
  ['gv','🎪','כרטיסי כניסה · גלובל וילג׳ (3 כרטיסים)','global-village-tickets.pdf'],
  ['mg','🌸','כרטיסי כניסה · גן הפרחים Miracle Garden (4 כרטיסים)','miracle-garden-tickets.pdf'],
  ['dpr','⚽','שוברים · Dubai Parks and Resorts, 4.12 (4 שוברים)','dubai-parks-4-dec.pdf'],
+ ['view','🌴','שוברים · The View at The Palm, 6.12 (4 שוברים)','view-at-the-palm-6-dec.pdf'],
  ['rc','🛡️','ביטוח השתתפות עצמית לרכב · RentalCover','rentalcover-SJUG-KYCK-INS.pdf']
 ];
 function renderDocs(){
