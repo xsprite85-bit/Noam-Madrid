@@ -629,6 +629,8 @@ body{background:#0a4a94!important}
       <div class="row"><span>🇮🇱 חדר המצב של משרד החוץ (24/7)</span><span class="ltr"><a href="tel:+97225303155">+972-2-5303155</a></span></div>
       <div class="row"><span>🩺 ביטוח הראל · מוקד חירום 24/7</span><span class="ltr"><a href="tel:+97237547030">+972-3-7547030</a></span></div>
       <div class="row"><span>🩺 ביטוח הראל · וואטסאפ</span><span class="ltr"><a href="https://wa.me/972527544589" target="_blank" rel="noopener">+972-52-7544589</a></span></div>
+      <div class="row"><span>👨‍⚕️ רופא דרך הביטוח (Air Doctor)</span><span><a href="https://www.air-dr.com/webapp/?data=eyJjIjoiNjIifQ" target="_blank" rel="noopener">הזמנת רופא</a>: במרפאה, בבית או בווידאו, בלי לשלם</span></div>
+      <div class="row"><span>👨‍⚕️ מוקד Air Doctor</span><span class="ltr"><a href="tel:+97235457547">03-5457547</a> · <a href="https://wa.me/972549958615" target="_blank" rel="noopener">WA +972-54-9958615</a></span></div>
       <div class="row"><span>👮 משטרת תיירות</span><span class="ltr"><a href="tel:+97128004438">+971 2 800 4438</a></span></div>
       <div class="row"><span>🇮🇱 שגרירות ישראל, אבו דאבי · חירום</span><span class="ltr"><a href="tel:+971524802591">+971 52 480 2591</a></span></div>
       <div class="row"><span>🇮🇱 קונסוליה בדובאי · נייד חירום</span><span class="ltr"><a href="tel:+971524785136">+971 52 478 5136</a></span></div>
@@ -837,7 +839,7 @@ body{background:#0a4a94!important}
       <div class="row"><span>השתתפות עצמית</span><span>0–30 $ לאירוע</span></div>
       <div class="row"><span>כלול גם</span><span>כבודה, ביטול או קיצור נסיעה, חיפוש וחילוץ, צד ג׳</span></div>
       <div class="row"><span>מוקד חירום 24/7</span><span class="ltr"><a href="tel:+97237547030">+972-3-7547030</a></span></div>
-      <div class="acts"><a class="btn gold" href="tel:+97237547030">📞 מוקד הראל</a><a class="btn nav" target="_blank" rel="noopener" href="https://wa.me/972527544589">💬 וואטסאפ</a><button class="btn ghost" style="color:var(--ink);border-color:#c6cfe4" onclick="openDoc('ins')">📄 הפוליסה</button></div>
+      <div class="acts"><a class="btn gold" href="tel:+97237547030">📞 מוקד הראל</a><a class="btn nav" target="_blank" rel="noopener" href="https://wa.me/972527544589">💬 וואטסאפ</a><a class="btn chk" target="_blank" rel="noopener" href="https://www.air-dr.com/webapp/?data=eyJjIjoiNjIifQ">👨‍⚕️ רופא (Air Doctor)</a><button class="btn ghost" style="color:var(--ink);border-color:#c6cfe4" onclick="openDoc('ins')">📄 הפוליסה</button></div>
       <div class="note">לפני שהולכים לרופא או לבית חולים מתקשרים קודם למוקד, והם מפנים למקום שעובד איתם, לרוב בלי לשלם במקום. שומרים כל קבלה ומסמך. מספר הפוליסה ואישור באנגלית לכל אחד נמצאים בקובץ (בקוד המשפחתי).</div>
     </div>
 
@@ -1494,7 +1496,7 @@ function renderMissions(){
   const upd=()=>{const w=r.children[0].offsetWidth+12;let k=Math.round(Math.abs(r.scrollLeft)/w);k=Math.max(0,Math.min(n-1,k));[...d.children].forEach((x,i)=>x.classList.toggle('on',i===k))};
   r.addEventListener('scroll',upd,{passive:true});upd();
 })();
-const APP_VER='20261207-1105';
+const APP_VER='20261208-2330';
 function verLabel(){if(!APP_VER)return 'פיתוח';const m=APP_VER.match(/^(\d{4})(\d\d)(\d\d)-(\d\d)(\d\d)$/);return m?(+m[3])+'.'+(+m[2])+' בשעה '+m[4]+':'+m[5]:APP_VER}
 async function hardRefresh(){
   const bt=document.getElementById('refBtn');if(bt)bt.textContent='מתעדכן…';toast('🔄 מתעדכן…');
